@@ -1,5 +1,5 @@
 ## `constructor(filename, basePath, onError, options)`
-`filename` {string} Either absolute or relative path to the sound file
+`filename` {string} Either absolute or relative path to the sound file. On android, absolute path starts with '/sdcard/', so if you want to access a sound called "my_sound.mp3" on Downloads folder, the absolute path will be: '/sdcard/Downloads/my_sound.mp3'.
 
 `basePath` {?string} Optional base path of the file. Omit this or pass `''` if `filename` is an absolute path. Otherwise, you may use one of the predefined directories: `Sound.MAIN_BUNDLE`, `Sound.DOCUMENT`, `Sound.LIBRARY`, `Sound.CACHES`.
 
