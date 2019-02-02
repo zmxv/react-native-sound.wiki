@@ -16,4 +16,4 @@ This happens with RN@0.45 up to the latest RN@0.47.2
 The version of react-native-sound is 0.10.4
 
 ## Playing sound over bluetooth speaker
-You would need <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" /> in your AndroidManifest.xml
+You would need `<uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />`  in your AndroidManifest.xml
