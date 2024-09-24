@@ -86,7 +86,7 @@ Deprecated. Use the static method `Sound.setCategory` instead.
 
 # Static Methods
 
-## `Sound.setCategory(value, mixWithOthers) (iOS only)`
+## `Sound.setCategory(value, mixWithOthers) (iOS & Android only)`
 
 `value` {string} Sets AVAudioSession category, which allows playing sound in background, stop sound playback when phone is locked, etc. Parameter options: "Ambient", "SoloAmbient", "Playback", "Record", "PlayAndRecord", "AudioProcessing", "MultiRoute".
 
